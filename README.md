@@ -129,17 +129,17 @@
         <td align="center" colspan="3"><strong><span title="ท่าตะโกพิทยาคม /tʰâː.tà.kōː pʰít.tʰā.jā.kʰōm/ proper noun"><abbr title="ท่าตะโกพิทยาคม /tʰâː.tà.kōː pʰít.tʰā.jā.kʰōm/ proper noun">Thatako Phitthayakhom</abbr></span> School</strong></td>
       </tr>
       <tr>
-        <td><a target="_blank" rel="noopener noreferrer" href="https://thatako.net">thatako.net</a></td>
-        <td>infrastructure <i>URL shortener, free subdomains, and more</i></td>
+        <td><a target="_blank" rel="noopener noreferrer" href="https://songs.tp.aitji.xyz">morning songs</a></td>
+        <td>morning song queue</td>
         <td>active</td>
       </tr>
       <tr>
-        <td><a target="_blank" rel="noopener noreferrer" href="https://pr.thatako.net">pr.thatako</a></td>
+        <td>TP Publicist</td>
         <td>public relations platform</td>
-        <td>active</td>
+        <td>retiring</td>
       </tr>
       <tr>
-        <td><a target="_blank" rel="noopener noreferrer" href="https://council.thatako.net">thatako-council</a></td>
+        <td><a target="_blank" rel="noopener noreferrer" href="https://council.tp.aitji.xyz">thatako-council</a></td>
         <td>student council website</td>
         <td>active</td>
       </tr>
